@@ -4,7 +4,9 @@ We need to calculate magnitudes. If we have the stellar mass and star formation 
 
 First we need to clone the code,
 
-`git clone https://github.com/cconroy20/fsps.git`
+```
+git clone https://github.com/cconroy20/fsps.git
+```
 
 and define the environment variable `SPS_HOME` in either `.bashrc`
 
